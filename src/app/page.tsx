@@ -3,6 +3,7 @@ import { SiteFooter } from "@/components/SiteFooter";
 import { Hero } from "@/components/sections/Hero";
 import { Problem } from "@/components/sections/Problem";
 import { HowItWorks } from "@/components/sections/HowItWorks";
+import { Providers } from "@/components/sections/Providers";
 
 export default function Home() {
   return (
@@ -12,7 +13,8 @@ export default function Home() {
         <Hero />
         <Problem />
         <HowItWorks />
-        {/* Sections to come: Providers, Cities, Testimonials, FAQ */}
+        <Providers />
+        {/* Sections to come: Cities, Testimonials, FAQ */}
       </main>
       <SiteFooter />
     </>
