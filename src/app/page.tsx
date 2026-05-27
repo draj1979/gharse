@@ -4,6 +4,7 @@ import { Hero } from "@/components/sections/Hero";
 import { Problem } from "@/components/sections/Problem";
 import { HowItWorks } from "@/components/sections/HowItWorks";
 import { Providers } from "@/components/sections/Providers";
+import { Cities } from "@/components/sections/Cities";
 
 export default function Home() {
   return (
@@ -14,7 +15,8 @@ export default function Home() {
         <Problem />
         <HowItWorks />
         <Providers />
-        {/* Sections to come: Cities, Testimonials, FAQ */}
+        <Cities />
+        {/* Sections to come: Testimonials, FAQ */}
       </main>
       <SiteFooter />
     </>
