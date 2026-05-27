@@ -6,6 +6,7 @@ import { HowItWorks } from "@/components/sections/HowItWorks";
 import { Providers } from "@/components/sections/Providers";
 import { Cities } from "@/components/sections/Cities";
 import { Testimonials } from "@/components/sections/Testimonials";
+import { FAQ } from "@/components/sections/FAQ";
 
 export default function Home() {
   return (
@@ -18,7 +19,8 @@ export default function Home() {
         <Providers />
         <Cities />
         <Testimonials />
-        {/* Sections to come: FAQ */}
+        <FAQ />
+        {/* Footer is the last section */}
       </main>
       <SiteFooter />
     </>
