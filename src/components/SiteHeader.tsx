@@ -25,12 +25,12 @@ export function SiteHeader() {
           <a href="#providers" className="hover:text-ink transition">For chefs</a>
           <a href="#cities" className="hover:text-ink transition">Cities</a>
           <a href="#faq" className="hover:text-ink transition">FAQ</a>
-          <a
-            href="#download"
+          <Link
+            href="/order"
             className="px-4 py-1.5 rounded-full text-sm bg-ink text-cream hover:bg-ink/90 transition"
           >
-            Get the app
-          </a>
+            Order now
+          </Link>
         </nav>
       </div>
     </header>

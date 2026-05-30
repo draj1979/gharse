@@ -35,8 +35,19 @@ export function Hero() {
             Choose a plan, eat, repeat.
           </p>
 
+          {/* Primary CTA → live ordering app */}
+          <div className="mt-9">
+            <Link
+              href="/order"
+              className="inline-flex items-center gap-2 rounded-2xl bg-saffron px-6 py-3.5 text-base font-semibold text-cream shadow-sm transition hover:bg-saffron-deep"
+            >
+              Order now
+              <span aria-hidden>→</span>
+            </Link>
+          </div>
+
           {/* App store CTAs */}
-          <div className="mt-9 flex flex-wrap items-center gap-3">
+          <div className="mt-4 flex flex-wrap items-center gap-3">
             <Link
               href="#download"
               aria-label="Download GharSe on the App Store"
